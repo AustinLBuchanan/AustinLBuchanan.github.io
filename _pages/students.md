@@ -22,7 +22,7 @@ author_profile: true
 4.  Maral Shahmizad
 -   Summer 2021 -- Summer 2025.
 -   First position: Decision Scientist at Delta Air Lines
--   [Website](https://maralshahmizad.github.io/MaralShahmizad/) [Twitter](https://twitter.com/maralshah1) [LinkedIn](https://www.linkedin.com/in/maral-shahmizad-8b9a9b19b/)
+-   [Website](https://maralshahmizad.github.io/MaralShahmizad/) [LinkedIn](https://www.linkedin.com/in/maral-shahmizad-8b9a9b19b/)
 
 5.  Mohammad Javad Naderi
 -   Fall 2017 -- Fall 2021.
@@ -33,11 +33,11 @@ author_profile: true
 -   Fall 2016 -- Summer 2020.
 -   First position: Postdoc at Iowa State University
 -   Current position: Senior Operations Research Developer at Southwest Airlines
--   [Website](https://halisalemi.github.io/) [Twitter](https://twitter.com/HASalemi) [LinkedIn](https://www.linkedin.com/in/hosseinali-salemi-a8762066/)
+-   [Website](https://halisalemi.github.io/) [LinkedIn](https://www.linkedin.com/in/hosseinali-salemi-a8762066/)
 
 7.  Hamidreza Validi 
 -   Fall 2016 -- Summer 2020.
--   [Website](https://sites.google.com/site/hamidrezavalidi2/home) [Twitter](https://twitter.com/ValidInequality) [LinkedIn](https://www.linkedin.com/in/hamidrezavalidi/)
+-   [Website](https://hamidrezavalidi.github.io/) [LinkedIn](https://www.linkedin.com/in/hamidrezavalidi/)
 -   First position: Postdoc at Rice University
 -   Current position: Assistant Professor at Texas Tech University
 
